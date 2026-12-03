@@ -54,6 +54,27 @@ make
 sudo make install
 ```
 
+### openSUSE Linux
+
+First install all required dependencies and build tools:
+```shell
+sudo zypper install \
+	gcc \
+	gcc-c++ \
+	make \
+	pkg-config \
+	git \
+	autoconf \
+	automake \
+	libtool \
+	libplist-2_0-devel \
+	libimobiledevice-devel \
+	libzip-devel \
+	usbmuxd
+```
+
+Then continue with the build steps described above.
+
 ## Usage
 
 First of all attach your device to your machine.
